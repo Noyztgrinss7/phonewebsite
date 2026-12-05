@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orvane One — Bronza va Vaqt</title>
+<meta name="description" content="Orvane One: bronza korpusli konsept smartfon.">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body data-page="home">
+<div class="curtain"><span>ORVANE</span></div><div class="cursor-inner"></div><div class="cursor-outer"></div>
+<header class="main-header"><a href="index.html" class="brand">Orvane</a><nav class="header-nav"><a href="index.html" class="nav-link current">Bosh sahifa</a><span class="nav-dot"></span><a href="kamera.html" class="nav-link">Kamera</a><span class="nav-dot"></span><a href="ekran.html" class="nav-link">Ekran</a><span class="nav-dot"></span><a href="studio.html" class="nav-link">3D Studio</a></nav><a href="aloqa.html" class="contact-btn magnetic">Aloqa <span class="btn-circle"></span></a></header>
+<div class="cinematic-container">
+<section class="slide active" id="slide-1">
+    <h1 class="slide-title">Bronza <br>va Vaqt</h1>
+    <div class="desc-row">
+      <p class="slide-desc col-1">Orvane One — asrlar sinovidan o‘tgan metall va zamonaviy texnologiya uyg‘unligi. Olovda shakllangan, qo‘lda abadiy.</p>
+      <p class="slide-desc col-2">Satin sayqallangan bronza ramka nurni yumshoq qaytaradi. Har bir egri chiziq kaftingizga mos yaratilgan.</p>
+    </div>
+  </section>
+  <section class="slide" id="slide-2">
+    <h2 class="slide-title">Nur <br>Ko‘zi</h2>
+    <p class="slide-desc">Uchta obyektivli kamera tizimi. 50 MP asosiy sensor soyadagi eng nozik tafsilotlarni ham saqlab qoladi.</p>
+  </section>
+  <section class="slide" id="slide-3">
+    <h2 class="slide-title">Suyuq Ekran</h2>
+    <p class="slide-desc">6.7 dyuymli OLED, 120 Hz. Tasvir erigan metall kabi silliq oqadi, qora rang esa chinakam qora.</p>
+  </section>
+  <section class="slide" id="slide-4">
+    <h2 class="slide-title">Abadiy <br>Quvvat</h2>
+    <p class="slide-desc">5000 mAh batareya va tez quvvatlash. Klassik shakl, yangi o‘lchamdagi chidamlilik.</p>
+  </section>
+</div>
+<div class="slide-image-mask" id="slide-2-img"><img src="assets/lens.svg" alt="Kamera obyektivi yaqindan"></div>
+<div class="hint">Telefonni suring va aylantiring</div>
+<div class="grid-horizontal-line"></div>
+<div class="grid-lines">
+  <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+  <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+  <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+  <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+  <div class="grid-line story-progress-container"><div class="grid-dot top"></div><div class="grid-dot bottom"></div>
+    <div class="story-dashes">
+      <div class="story-dash"><div class="story-dash-fill" id="dash-fill-1"></div></div>
+      <div class="story-dash"><div class="story-dash-fill" id="dash-fill-2"></div></div>
+      <div class="story-dash"><div class="story-dash-fill" id="dash-fill-3"></div></div>
+      <div class="story-dash"><div class="story-dash-fill" id="dash-fill-4"></div></div>
+    </div>
+  </div>
+</div>
+<canvas id="webgl"></canvas>
+<script src="js/ui.js"></script>
+<script src="js/scene.js"></script>
+</body>
+</html>

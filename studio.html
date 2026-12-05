@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3D Studio — Orvane One</title>
+<meta name="description" content="Orvane One: bronza korpusli konsept smartfon.">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body data-page="studio">
+<div class="curtain"><span>ORVANE</span></div><div class="cursor-inner"></div><div class="cursor-outer"></div>
+<header class="main-header"><a href="index.html" class="brand">Orvane</a><nav class="header-nav"><a href="index.html" class="nav-link">Bosh sahifa</a><span class="nav-dot"></span><a href="kamera.html" class="nav-link">Kamera</a><span class="nav-dot"></span><a href="ekran.html" class="nav-link">Ekran</a><span class="nav-dot"></span><a href="studio.html" class="nav-link current">3D Studio</a></nav><a href="aloqa.html" class="contact-btn magnetic">Aloqa <span class="btn-circle"></span></a></header>
+<div class="studio">
+<div class="studio-head"><h1 class="slide-title">Studio</h1><p class="lead reveal">Suring — aylantirish. G‘ildirak yoki ikki barmoq — yaqinlashtirish. Ikki marta bosish — qaytarish.</p></div>
+<div class="toolbar reveal">
+<div class="swatches"><button class="sw on" data-color="bronze" style="--c:#b8794a" aria-label="Bronza"></button><button class="sw" data-color="sapphire" style="--c:#3d6594" aria-label="Sapfir"></button><button class="sw" data-color="graphite" style="--c:#55575c" aria-label="Grafit"></button><button class="sw" data-color="gold" style="--c:#d8b46a" aria-label="Oltin"></button></div>
+<div class="tools"><button data-view-btn="0">Old</button><button data-view-btn="3.1416">Orqa</button><button data-view-btn="1.5708">Yon</button><button data-zoom="-0.15" aria-label="Yaqinlashtirish">+</button><button data-zoom="0.15" aria-label="Uzoqlashtirish">−</button><button id="auto" aria-pressed="false">Avto</button></div>
+</div></div>
+<div class="grid-horizontal-line"></div>
+<div class="grid-lines">
+  <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+  <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+  <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+  <div class="grid-line"><div class="grid-dot top"></div><div class="grid-dot bottom"></div></div>
+  <div class="grid-line story-progress-container"><div class="grid-dot top"></div><div class="grid-dot bottom"></div>
+    <div class="story-dashes">
+      <div class="story-dash"><div class="story-dash-fill" id="dash-fill-1"></div></div>
+      <div class="story-dash"><div class="story-dash-fill" id="dash-fill-2"></div></div>
+      <div class="story-dash"><div class="story-dash-fill" id="dash-fill-3"></div></div>
+      <div class="story-dash"><div class="story-dash-fill" id="dash-fill-4"></div></div>
+    </div>
+  </div>
+</div>
+<canvas id="webgl"></canvas>
+<script src="js/ui.js"></script>
+<script src="js/scene.js"></script>
+</body>
+</html>
